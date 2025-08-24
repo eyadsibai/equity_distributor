@@ -1,0 +1,12 @@
+[project]
+name = "equity-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "altair>=5.5.0",
+    "pandas>=2.3.2",
+    "streamlit>=1.48.1",
+    "watchdog>=6.0.0",
+]
